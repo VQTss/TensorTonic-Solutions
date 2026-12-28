@@ -1,4 +1,5 @@
 import numpy as np
+from numpy import asarray, float64
 
 def create_array(data: list) -> np.ndarray:
-    return np.array(data, 'd')
+    return asarray(data, float64)
